@@ -15,5 +15,11 @@ cd "C:\path\to\your\folder"
 
 dir
 
-.\Winsoc
+.\Winsoc.ps1
 ```
+
+# Links
+
+Microsoft - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.7
+
+Microsoft - https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-get-winevent-queries-with-filterhashtable?view=powershell-7.7
