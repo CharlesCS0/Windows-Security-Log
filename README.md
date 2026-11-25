@@ -35,6 +35,8 @@ TimeCreated                     Id LevelDisplayName Message
 01/12/2026 00:00:00           4625 Information      An account failed to log on.…
 ```
 
+**Note: The example shows 2 but it will show 1000, the purpose of this exaple is to show you want the differents is between looking for event ID 4624 and 4625**
+
 # System Requirements
 
 - Windows 11
