@@ -37,8 +37,8 @@ TimeCreated                     Id LevelDisplayName Message
 
 # Links
 
-Microsoft - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.7
+Microsoft - Get-WinEvent - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.7
 
-Microsoft - https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-get-winevent-queries-with-filterhashtable?view=powershell-7.7
+Microsoft - Creating Get-WinEvent queries with FilterHashtable - https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-get-winevent-queries-with-filterhashtable?view=powershell-7.7
 
 
