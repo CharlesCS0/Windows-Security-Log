@@ -35,6 +35,11 @@ TimeCreated                     Id LevelDisplayName Message
 01/12/2026 00:00:00           4625 Information      An account failed to log on.…
 ```
 
+# System Requirements
+
+- Windows 11
+- Administrator permissions
+
 # Links
 
 Microsoft - Get-WinEvent - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.7
