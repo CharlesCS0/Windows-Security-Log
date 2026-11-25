@@ -40,6 +40,10 @@ TimeCreated                     Id LevelDisplayName Message
 - Windows 11
 - Administrator permissions
 
+### Disclaimer
+
+**The Get-WinEvent link states it works with Windows Vista and later Windows operating systems however, the author does not have any current VMs that contain an older version of Windows to test.**
+
 # Links
 
 Microsoft - Get-WinEvent - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.7
