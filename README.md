@@ -19,8 +19,23 @@ dir
 .\Winsoc.ps1
 ```
 
+## Example outcome
+
+```
+   ProviderName: Microsoft-Windows-Security-Auditing
+
+TimeCreated                     Id LevelDisplayName Message
+-----------                     -- ---------------- -------
+01/12/2026 00:00:00           4624 Information      An account was successfully logged on.…
+01/12/2026 00:00:00           4625 Information      An account failed to log on.…
+```
+
+Shows a 1000 of the newest securitys logs
+
 # Links
 
 Microsoft - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.7
 
 Microsoft - https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-get-winevent-queries-with-filterhashtable?view=powershell-7.7
+
+
