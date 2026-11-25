@@ -8,6 +8,8 @@ ID 4624 - successful logon attempts
 
 ID 4625 - failed logon attempts
 
+The information displayed shows a 1000 of the newest security logs
+
 ## How to use
 
 Run PowerShell as administrator 
@@ -32,8 +34,6 @@ TimeCreated                     Id LevelDisplayName Message
 01/12/2026 00:00:00           4624 Information      An account was successfully logged on.…
 01/12/2026 00:00:00           4625 Information      An account failed to log on.…
 ```
-
-Shows a 1000 of the newest securitys logs
 
 # Links
 
