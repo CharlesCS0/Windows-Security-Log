@@ -39,7 +39,8 @@ TimeCreated                     Id LevelDisplayName Message
 
 # System Requirements
 
-- Windows 10 or 11
+- Windows 10 
+- Windows 11
 - Administrator permissions
 
 ### Disclaimer
