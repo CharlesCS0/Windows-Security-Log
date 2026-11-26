@@ -44,7 +44,13 @@ TimeCreated                     Id LevelDisplayName Message
 
 ### Disclaimer
 
-**The Get-WinEvent link states it works with Windows Vista and later Windows operating systems. However, the oldest verison of Windows the author has access to for testing purposes is 64-bit verison of Windows 10.**
+**The Get-WinEvent document states it works with Windows Vista and later Windows operating systems. However, the oldest version of Windows the author has access to for testing purposes is Windows 10 (64-bit).**
+
+The following operating systems have not been tested:
+- Windows Vista
+- Windows 7
+- Windows 8
+- Windows 8.1
 
 ## Links
 
